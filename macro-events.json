@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T11:09:35.360Z",
+  "updatedAt": "2026-12-04T07:42:51.289Z",
   "verificationSummary": {
-    "confirmed": 24,
-    "unconfirmed": 7,
+    "confirmed": 27,
+    "unconfirmed": 6,
     "mismatched": 7
   },
   "events": [
@@ -272,9 +272,7 @@
       "sources": [
         "bls.gov 2026 공식 일정"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2026-12-09",
@@ -293,9 +291,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "bls-ppi-2026-12-09",
@@ -314,9 +310,7 @@
       "sources": [
         "bls.gov 2026 공식 일정"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "bls-cpi-2026-12-10",
@@ -335,9 +329,28 @@
       "sources": [
         "bls.gov 2026 공식 일정"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
+    },
+    {
+      "id": "earnings-META-2027-01-27",
+      "date": "2027-01-27",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "메타 (META) 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "MEDIUM",
+      "btcBias": "correlated",
+      "description": "디지털 광고·AI 인프라 지출 지표. ✓ AlphaVantage + NASDAQ 교차 검증 완료.",
+      "bull": "광고 성장 + AI ROI 입증 → 위험자산 선호 강화",
+      "bear": "비용 증가 + 광고 둔화 → 기술주 매도 압력",
+      "confirmed": true,
+      "sources": [
+        "AlphaVantage",
+        "NASDAQ"
+      ],
+      "mismatch": false,
+      "autoFetched": true
     },
     {
       "id": "earnings-MSFT-2027-01-27",
@@ -349,17 +362,37 @@
       "categoryLabel": "기업 실적",
       "impact": "HIGH",
       "btcBias": "correlated",
-      "description": "클라우드·AI 수요 지표. Azure OpenAI 매출 성장률이 핵심. (단일 소스 — 공식 IR 확인 권장)",
+      "description": "클라우드·AI 수요 지표. Azure OpenAI 매출 성장률이 핵심. ✓ AlphaVantage + NASDAQ 교차 검증 완료.",
       "bull": "클라우드 성장 가속 → 기술주 랠리 → BTC 상승 동반",
       "bear": "클라우드 둔화 → 기술주 조정 → 위험자산 약세",
-      "confirmed": false,
+      "confirmed": true,
       "sources": [
-        "AlphaVantage"
+        "AlphaVantage",
+        "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "low",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
+    },
+    {
+      "id": "earnings-TSLA-2027-01-27",
+      "date": "2027-01-27",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "테슬라 (TSLA) 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "MEDIUM",
+      "btcBias": "correlated",
+      "description": "위험자산 대표 주자. BTC와 높은 상관관계. ✓ AlphaVantage + NASDAQ 교차 검증 완료.",
+      "bull": "강한 실적 + 에너지 사업 성장 → 위험자산 + BTC 상승",
+      "bear": "마진 압박 + 수요 둔화 → 위험자산 전반 약세",
+      "confirmed": true,
+      "sources": [
+        "AlphaVantage",
+        "NASDAQ"
+      ],
+      "mismatch": false,
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-01-28",
@@ -377,6 +410,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -1093,9 +1127,7 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "low",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-01-29",
@@ -1114,9 +1146,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-03-18",
@@ -1134,6 +1164,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -1849,9 +1880,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-04-29",
@@ -1892,9 +1921,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-06-17",
@@ -1912,6 +1939,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -2627,9 +2655,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-07-29",
@@ -2647,6 +2673,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -3362,9 +3389,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-08-22",
@@ -3383,9 +3408,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-09-16",
@@ -3403,6 +3426,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -4118,9 +4142,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-10-28",
@@ -4138,6 +4160,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -4853,9 +4876,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-12-09",
@@ -4873,6 +4894,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -5476,9 +5498,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2028-01-31",
@@ -5497,9 +5517,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     },
     {
       "id": "fomc-2028-03-20",
@@ -5518,10 +5536,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-03"
+      "autoFetched": true
     }
-  ],
-  "verifiedAt": "2026-12-03"
+  ]
 }
