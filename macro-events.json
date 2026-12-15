@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T06:25:08.193Z",
+  "updatedAt": "2026-12-15T13:48:42.038Z",
   "verificationSummary": {
-    "confirmed": 25,
-    "unconfirmed": 6,
+    "confirmed": 28,
+    "unconfirmed": 5,
     "mismatched": 7
   },
   "events": [
@@ -274,9 +274,7 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "earnings-MSFT-2027-01-27",
@@ -297,9 +295,7 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "earnings-TSLA-2027-01-27",
@@ -320,9 +316,7 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-01-28",
@@ -1046,6 +1040,7 @@
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)"
       ],
       "autoFetched": false,
@@ -1054,28 +1049,6 @@
       "verificationNote": "Fed fomccalendars.htm raw HTML 직접 검증. 회의 2일차(수요일)가 결정/기자회견일.",
       "mismatch": true,
       "_autoDate": "2027-01-29"
-    },
-    {
-      "id": "earnings-AAPL-2027-01-28",
-      "date": "2027-01-28",
-      "time": "16:00",
-      "tz": "ET",
-      "title": "애플 (AAPL) 실적 발표",
-      "category": "earnings",
-      "categoryLabel": "기업 실적",
-      "impact": "HIGH",
-      "btcBias": "correlated",
-      "description": "세계 시총 1위 기술주. AI 기능 확장·아이폰 수요가 나스닥 방향성을 결정. (단일 소스 — 공식 IR 확인 권장)",
-      "bull": "EPS 상회 + AI 서비스 성장 → 나스닥 강세 → BTC 간접 수혜",
-      "bear": "아이폰 판매 둔화 → 기술주 조정 → 위험자산 약세",
-      "confirmed": false,
-      "sources": [
-        "AlphaVantage"
-      ],
-      "mismatch": false,
-      "autoFetched": true,
-      "confidence": "low",
-      "verifiedAt": "2026-12-15"
     },
     {
       "id": "fomc-2027-01-29",
@@ -1094,9 +1067,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "earnings-AMD-2027-02-02",
@@ -1117,9 +1088,7 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "earnings-GOOGL-2027-02-03",
@@ -1140,9 +1109,70 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
+    },
+    {
+      "id": "earnings-AAPL-2027-02-04",
+      "date": "2027-02-04",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "애플 (AAPL) 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "HIGH",
+      "btcBias": "correlated",
+      "description": "세계 시총 1위 기술주. AI 기능 확장·아이폰 수요가 나스닥 방향성을 결정. ✓ AlphaVantage + NASDAQ 교차 검증 완료.",
+      "bull": "EPS 상회 + AI 서비스 성장 → 나스닥 강세 → BTC 간접 수혜",
+      "bear": "아이폰 판매 둔화 → 기술주 조정 → 위험자산 약세",
+      "confirmed": true,
+      "sources": [
+        "AlphaVantage",
+        "NASDAQ"
+      ],
+      "mismatch": false,
+      "autoFetched": true
+    },
+    {
+      "id": "earnings-AMZN-2027-02-04",
+      "date": "2027-02-04",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "AMZN 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "MEDIUM",
+      "btcBias": "correlated",
+      "description": "AMZN 분기 실적 발표. ✓ AlphaVantage + NASDAQ 교차 검증 완료.",
+      "bull": "EPS 상회 → 주가 상승",
+      "bear": "EPS 미스 → 주가 하락",
+      "confirmed": true,
+      "sources": [
+        "AlphaVantage",
+        "NASDAQ"
+      ],
+      "mismatch": false,
+      "autoFetched": true
+    },
+    {
+      "id": "earnings-MSTR-2027-02-04",
+      "date": "2027-02-04",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "마이크로스트래티지 (MSTR) 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "HIGH",
+      "btcBias": "correlated",
+      "description": "최대 기업 BTC 보유자. 추가 매입 공시 가능성. ✓ AlphaVantage + NASDAQ 교차 검증 완료.",
+      "bull": "추가 BTC 매입 공시 → BTC 수급 긍정 + 심리 강화",
+      "bear": "매입 중단 또는 손실 → BTC 약세 심리 확산",
+      "confirmed": true,
+      "sources": [
+        "AlphaVantage",
+        "NASDAQ"
+      ],
+      "mismatch": false,
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-03-18",
@@ -1160,6 +1190,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -1892,9 +1923,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-04-29",
@@ -1935,9 +1964,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-06-17",
@@ -1955,6 +1982,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -2687,9 +2715,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-07-29",
@@ -2707,6 +2733,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -3439,9 +3466,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-08-22",
@@ -3460,9 +3485,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-09-16",
@@ -3480,6 +3503,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -4212,9 +4236,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-10-28",
@@ -4232,6 +4254,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -4964,9 +4987,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2027-12-09",
@@ -4984,6 +5005,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -5604,9 +5626,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2028-01-31",
@@ -5625,9 +5645,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     },
     {
       "id": "fomc-2028-03-20",
@@ -5646,10 +5664,7 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true,
-      "confidence": "high",
-      "verifiedAt": "2026-12-15"
+      "autoFetched": true
     }
-  ],
-  "verifiedAt": "2026-12-15"
+  ]
 }
