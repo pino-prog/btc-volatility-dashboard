@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:48:42.038Z",
+  "updatedAt": "2026-12-16T04:13:17.513Z",
   "verificationSummary": {
     "confirmed": 28,
     "unconfirmed": 5,
@@ -274,7 +274,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-MSFT-2027-01-27",
@@ -295,7 +297,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-TSLA-2027-01-27",
@@ -316,7 +320,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-01-28",
@@ -1067,7 +1073,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-AMD-2027-02-02",
@@ -1088,7 +1096,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-GOOGL-2027-02-03",
@@ -1109,7 +1119,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-AAPL-2027-02-04",
@@ -1130,7 +1142,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-AMZN-2027-02-04",
@@ -1151,7 +1165,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "earnings-MSTR-2027-02-04",
@@ -1172,7 +1188,9 @@
         "NASDAQ"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-03-18",
@@ -1923,7 +1941,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-04-29",
@@ -1964,7 +1984,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-06-17",
@@ -2715,7 +2737,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-07-29",
@@ -3466,7 +3490,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-08-22",
@@ -3485,7 +3511,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-09-16",
@@ -4236,7 +4264,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-10-28",
@@ -4987,7 +5017,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2027-12-09",
@@ -5626,7 +5658,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2028-01-31",
@@ -5645,7 +5679,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     },
     {
       "id": "fomc-2028-03-20",
@@ -5664,7 +5700,10 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-16"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-16"
 }
