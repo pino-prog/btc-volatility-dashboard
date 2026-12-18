@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:29:20.284Z",
+  "updatedAt": "2026-12-18T15:40:29.975Z",
   "verificationSummary": {
     "confirmed": 20,
     "unconfirmed": 13,
@@ -273,7 +273,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-MSFT-2027-01-27",
@@ -293,7 +295,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-TSLA-2027-01-27",
@@ -313,7 +317,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-01-28",
@@ -1071,7 +1077,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-AMD-2027-02-02",
@@ -1091,7 +1099,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-GOOGL-2027-02-03",
@@ -1111,7 +1121,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-AAPL-2027-02-04",
@@ -1131,7 +1143,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-AMZN-2027-02-04",
@@ -1151,7 +1165,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "earnings-MSTR-2027-02-04",
@@ -1171,7 +1187,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-03-18",
@@ -1929,7 +1947,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-04-29",
@@ -1970,7 +1990,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-06-17",
@@ -2728,7 +2750,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-07-29",
@@ -3486,7 +3510,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-08-22",
@@ -3505,7 +3531,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-09-16",
@@ -4263,7 +4291,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-10-28",
@@ -5021,7 +5051,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2027-12-09",
@@ -5667,7 +5699,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2028-01-31",
@@ -5686,7 +5720,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "fomc-2028-03-20",
@@ -5705,7 +5741,10 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2026-12-18"
     }
-  ]
+  ],
+  "verifiedAt": "2026-12-18"
 }
