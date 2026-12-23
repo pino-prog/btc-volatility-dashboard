@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T22:58:57.295Z",
+  "updatedAt": "2026-12-23T05:47:03.035Z",
   "verificationSummary": {
     "confirmed": 21,
-    "unconfirmed": 13,
+    "unconfirmed": 14,
     "mismatched": 7
   },
   "events": [
@@ -1059,6 +1059,7 @@
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)"
       ],
       "autoFetched": false,
@@ -1188,6 +1189,26 @@
       "autoFetched": true
     },
     {
+      "id": "earnings-COIN-2027-02-11",
+      "date": "2027-02-11",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "코인베이스 (COIN) 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "HIGH",
+      "btcBias": "correlated",
+      "description": "크립토 시장 직접 노출. COIN 실적 = 크립토 거래량·심리 확인. (단일 소스 — 공식 IR 확인 권장)",
+      "bull": "거래량·수수료 증가 → 크립토 시장 건강성 확인 → BTC 강세",
+      "bear": "거래량 감소 → 크립토 시장 침체 신호 → BTC 약세",
+      "confirmed": false,
+      "sources": [
+        "AlphaVantage"
+      ],
+      "mismatch": false,
+      "autoFetched": true
+    },
+    {
       "id": "fomc-2027-03-18",
       "date": "2027-03-18",
       "time": "14:00",
@@ -1203,6 +1224,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -2744,6 +2766,7 @@
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)"
       ],
       "autoFetched": false,
@@ -2788,6 +2811,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
@@ -4307,6 +4331,7 @@
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)"
       ],
       "autoFetched": false,
@@ -5079,6 +5104,7 @@
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)"
       ],
       "autoFetched": false,
@@ -5123,6 +5149,7 @@
       "confirmed": true,
       "sources": [
         "federalreserve.gov (공식, raw HTML 직접 확인)",
+        "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
         "federalreserve.gov (공식)",
