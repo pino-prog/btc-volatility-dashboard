@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:26:04.990Z",
+  "updatedAt": "2027-01-01T17:13:45.664Z",
   "verificationSummary": {
     "confirmed": 13,
     "unconfirmed": 15,
@@ -273,7 +273,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-MSFT-2027-01-27",
@@ -293,7 +295,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-TSLA-2027-01-27",
@@ -313,7 +317,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "fomc-2027-01-28",
@@ -357,7 +363,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-GOOGL-2027-02-03",
@@ -377,7 +385,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-AAPL-2027-02-04",
@@ -397,7 +407,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-AMZN-2027-02-04",
@@ -417,7 +429,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-MSTR-2027-02-04",
@@ -437,7 +451,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-COIN-2027-02-11",
@@ -457,7 +473,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "earnings-NVDA-2027-02-24",
@@ -477,7 +495,9 @@
         "AlphaVantage"
       ],
       "mismatch": false,
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "low",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "fomc-2027-03-18",
@@ -662,7 +682,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "fomc-2028-03-19",
@@ -681,7 +703,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "fomc-2028-05-07",
@@ -700,7 +724,9 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "fomc-2028-06-18",
@@ -719,7 +745,10 @@
       "sources": [
         "federalreserve.gov (공식)"
       ],
-      "autoFetched": true
+      "autoFetched": true,
+      "confidence": "high",
+      "verifiedAt": "2027-01-01"
     }
-  ]
+  ],
+  "verifiedAt": "2027-01-01"
 }
