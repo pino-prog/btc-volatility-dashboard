@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T19:47:40.618Z",
+  "updatedAt": "2027-01-02T05:51:16.417Z",
   "verificationSummary": {
     "confirmed": 13,
-    "unconfirmed": 15,
+    "unconfirmed": 16,
     "mismatched": 7
   },
   "events": [
@@ -472,6 +472,26 @@
       "description": "AI 인프라 수요 바로미터. BTC-나스닥 상관계수 r=0.72. 실적 강세 시 위험자산 전반 상승 촉매. (단일 소스 — 공식 IR 확인 권장)",
       "bull": "EPS·매출 상회 + 가이던스 상향 → 나스닥 급등 → BTC 연동 상승",
       "bear": "실적 미스 또는 공급 이슈 → 기술주 전반 매도 → BTC 동반 하락",
+      "confirmed": false,
+      "sources": [
+        "AlphaVantage"
+      ],
+      "mismatch": false,
+      "autoFetched": true
+    },
+    {
+      "id": "earnings-MARA-2027-02-25",
+      "date": "2027-02-25",
+      "time": "16:00",
+      "tz": "ET",
+      "title": "마라 홀딩스 (MARA) 실적 발표",
+      "category": "earnings",
+      "categoryLabel": "기업 실적",
+      "impact": "MEDIUM",
+      "btcBias": "correlated",
+      "description": "BTC 채굴 상장사. BTC 가격과 거의 동기화. (단일 소스 — 공식 IR 확인 권장)",
+      "bull": "채굴 효율 개선 + BTC 가격 상승 → 강한 매수 연동",
+      "bear": "에너지 비용 증가 + 해시레이트 압박 → 채굴주 하락",
       "confirmed": false,
       "sources": [
         "AlphaVantage"
